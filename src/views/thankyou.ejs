@@ -1,0 +1,9 @@
+<% const first = (name || '').split(' ')[0] || 'Customer'; %>
+<% const body = `
+  <div class="card">
+    <h2>Thank you, ${first}! 🎉</h2>
+    <p>Your pickup request has been received. Our team will contact you shortly.</p>
+    <a class="btn primary" href="/">Back to Home</a>
+  </div>
+` -%>
+<%- include('layout', { title, body }) %>

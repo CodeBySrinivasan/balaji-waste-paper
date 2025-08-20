@@ -1,0 +1,17 @@
+{
+  "name": "balaji-waste-paper-mart-phase1",
+  "version": "1.0.0",
+  "description": "Phase 1 MVP web app for Balaji Waste Paper Mart (Chennai) \u2013 pickup requests + admin dashboard",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  }
+}

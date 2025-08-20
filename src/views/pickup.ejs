@@ -1,0 +1,46 @@
+<% const body = `
+  <div class="card">
+    <h2>Pickup Request Form</h2>
+    <form method="post" action="/pickup">
+      <div class="row">
+        <div>
+          <label>Full Name</label>
+          <input class="input" name="name" required placeholder="e.g., Ramesh Kumar" />
+        </div>
+        <div>
+          <label>Phone Number</label>
+          <input class="input" name="phone" required pattern="[0-9+\- ]{8,}" placeholder="e.g., 98765 43210" />
+        </div>
+      </div>
+
+      <div>
+        <label>Complete Address</label>
+        <textarea class="input" name="address" rows="3" required placeholder="House/Flat, Street, Area, City, PIN"></textarea>
+      </div>
+
+      <div>
+        <label>Item Type</label>
+        <select name="item_type" class="input" required>
+          <option value="Paper">Paper</option>
+          <option value="Cardboard">Cardboard</option>
+          <option value="Plastic">Plastic</option>
+          <option value="Metal">Metal</option>
+          <option value="E‑Waste">E‑Waste</option>
+          <option value="Mixed">Mixed</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Additional Notes (optional)</label>
+          <input class="input" name="notes" placeholder="Landmark, preferred time, etc." />
+        </div>
+        <div>
+          <label>&nbsp;</label>
+          <button class="btn success" type="submit">Submit Request</button>
+        </div>
+      </div>
+    </form>
+  </div>
+` -%>
+<%- include('layout', { title, body }) %>

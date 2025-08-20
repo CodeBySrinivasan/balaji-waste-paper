@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <div class="brand">🧾 <%= brand.name %></div>
+      <div class="small"><%= brand.tagline %></div>
+    </div>
+    <%- body %>
+    <footer>© <%= new Date().getFullYear() %> <%= brand.name %> • Made for Srinivasan’s dad ❤️ • <a class="btn ghost" href="tel:<%= brand.phone %>">Call: <%= brand.phone %></a></footer>
+  </div>
+</body>
+</html>

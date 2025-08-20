@@ -1,0 +1,27 @@
+<% const body = `
+  <div class="grid" style="margin-top:12px">
+    <div class="card">
+      <h2>Sell Your Scrap. We Pick Up From Your Doorstep.</h2>
+      <p class="small">Paper • Cardboard • Plastic • Metal • E‑Waste</p>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px">
+        <a class="btn primary" href="/pickup">Request a Pickup</a>
+        <a class="btn ghost" href="tel:${brand.phone}">Call: ${brand.phone}</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>How it works</h3>
+      <ol>
+        <li>Submit a pickup request (no need to weigh items).</li>
+        <li>Our team visits, weighs items, and pays you on the spot.</li>
+        <li>Digital entry is saved for transparency.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3>Accepted Items</h3>
+      <p>Old newspapers, magazines, office paper, cardboard boxes, plastic bottles, HDPE/LDPE, aluminium, iron, copper, e‑waste, and more.</p>
+    </div>
+  </div>
+` -%>
+<%- include('layout', { title, body }) %>
